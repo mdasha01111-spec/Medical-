@@ -1,0 +1,152 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Запис</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<nav>
+
+<div class="logo">
+Medical+
+</div>
+
+<div class="menu">
+
+<a href="index.html">Головна</a>
+
+<a href="about.html">Про нас</a>
+
+<a href="doctors.html">Лікарі</a>
+
+<a href="appointment.html">Запис</a>
+
+<a href="register.html">Реєстрація</a>
+
+<a href="account.html" class="account-link">Кабінет</a>
+
+<a href="review.html">Відгук</a>
+
+<a href="admin-login.html">Адмін</a>
+
+</div>
+
+</nav>
+
+</header>
+
+<section>
+
+<h1 class="title">
+Запис на прийом
+</h1>
+
+<form id="appointmentForm" class="form">
+
+<input type="text"
+id="firstName"
+placeholder="Ваше ім’я"
+required>
+
+<input type="text"
+id="lastName"
+placeholder="Ваш прізвище"
+required>
+
+<input type="text"
+id="middleName"
+placeholder="По батькові"
+required>
+
+
+<input type="number"
+id="age"
+placeholder="Ваш вік"
+required>
+
+<input type="tel"
+id="phone"
+placeholder="Номер телефону"
+required>
+
+<input type="email"
+id="email"
+placeholder="Email"
+required>
+
+<select id="doctor" required>
+
+<option value="">
+Оберіть лікаря
+</option>
+
+<option>
+Бамбук Валерій Юрійович
+</option>
+
+<option>
+Ковальчук Євгенія Вікторівна
+</option>
+
+<option>
+Єремчук Віктор Ярославович
+</option>
+
+</select>
+
+<input
+id="date"
+type="date"
+required>
+
+<input
+id="time"
+type="time"
+required>
+
+<input type="text"
+id="symptoms"
+placeholder="Опишіть коротко симптоми"
+required>
+
+<div id="accountPasswordBox" class="account-password-box">
+
+<p>
+Цей email ще не зареєстрований. Створіть пароль, щоб після запису бачити свої прийоми в кабінеті пацієнта.
+</p>
+
+<input type="password"
+id="accountPassword"
+placeholder="Пароль для кабінету">
+
+</div>
+
+<button type="submit">
+Записатись
+</button>
+
+<div id="appointmentSuccess" class="success">
+
+✔ Запис успішно створено
+
+</div>
+
+</form>
+
+</section>
+
+<script src="frontend.js"></script>
+
+</body>
+</html>
+

@@ -1,0 +1,126 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Панель адміністратора</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<nav>
+
+<div class="logo">
+Medical+
+</div>
+
+<div class="menu">
+
+<a href="index.html">Головна</a>
+
+<a href="about.html">Про нас</a>
+
+<a href="doctors.html">Лікарі</a>
+
+<a href="appointment.html">Запис</a>
+
+<a href="register.html">Реєстрація</a>
+
+<a href="account.html" class="account-link">Кабінет</a>
+
+<a href="review.html">Відгук</a>
+
+</div>
+
+</nav>
+
+</header>
+
+<section class="admin-container">
+
+<h1 class="title">
+Панель адміністратора
+</h1>
+
+<h2>
+Записи пацієнтів
+</h2>
+
+<input
+type="text"
+id="searchInput"
+placeholder="Пошук пацієнта...">
+
+<table class="admin-table">
+
+<thead>
+
+<tr>
+
+<th>Ім'я</th>
+<th>Прізвище</th>
+<th>По батькові</th>
+<th>Вік</th>
+<th>Телефон</th>
+<th>Email</th>
+<th>Лікар</th>
+<th>Дата</th>
+<th>Час</th>
+<th>Симптоми</th>
+<th>Дії</th>
+
+</tr>
+
+</thead>
+
+<tbody id="appointmentsTable">
+
+</tbody>
+
+</table>
+
+</section>
+
+<section class="admin-container">
+
+<h2>
+Відгуки пацієнтів
+</h2>
+
+<table class="admin-table">
+
+<thead>
+
+<tr>
+<th>Ім'я</th>
+<th>Клініка</th>
+<th>Лікар</th>
+<th>Оцінка лікаря</th>
+<th>Текст</th>
+<th>Дата</th>
+<th>Дії</th>
+</tr>
+
+</thead>
+
+<tbody id="adminReviewsTable">
+</tbody>
+
+</table>
+
+</section>
+
+<script src="frontend.js"></script>
+
+</body>
+
+</html>

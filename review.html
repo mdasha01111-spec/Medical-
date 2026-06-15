@@ -1,0 +1,120 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Відгук</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<nav>
+
+<div class="logo">
+Medical+
+</div>
+
+<div class="menu">
+
+<a href="index.html">Головна</a>
+
+<a href="about.html">Про нас</a>
+
+<a href="doctors.html">Лікарі</a>
+
+<a href="appointment.html">Запис</a>
+
+<a href="register.html">Реєстрація</a>
+
+<a href="account.html" class="account-link">Кабінет</a>
+
+<a href="review.html">Відгук</a>
+
+<a href="admin-login.html">Адмін</a>
+
+</div>
+
+</nav>
+
+</header>
+
+<section>
+
+<h1 class="title">
+Залишити відгук
+</h1>
+
+<form id="reviewForm" class="form">
+
+<input type="text"
+id="reviewName"
+placeholder="Ваше ім’я"
+required>
+
+<label class="field-label" for="clinicRating">
+Оцініть клініку
+</label>
+
+<select id="clinicRating" required>
+<option value="">Оберіть оцінку</option>
+<option value="5">★★★★★ - відмінно</option>
+<option value="4">★★★★☆ - добре</option>
+<option value="3">★★★☆☆ - нормально</option>
+<option value="2">★★☆☆☆ - погано</option>
+<option value="1">★☆☆☆☆ - дуже погано</option>
+</select>
+
+<label class="field-label" for="reviewDoctor">
+Який лікар вас лікував?
+</label>
+
+<select id="reviewDoctor" required>
+<option value="">Оберіть лікаря</option>
+<option>Бамбук Валерій Юрійович</option>
+<option>Ковальчук Євгенія Вікторівна</option>
+<option>Єремчук Віктор Ярославович</option>
+</select>
+
+<label class="field-label" for="doctorRating">
+Оцініть лікаря
+</label>
+
+<select id="doctorRating" required>
+<option value="">Оберіть оцінку</option>
+<option value="5">★★★★★ - відмінно</option>
+<option value="4">★★★★☆ - добре</option>
+<option value="3">★★★☆☆ - нормально</option>
+<option value="2">★★☆☆☆ - погано</option>
+<option value="1">★☆☆☆☆ - дуже погано</option>
+</select>
+
+<textarea
+id="reviewText"
+placeholder="Напишіть ваш відгук"
+required></textarea>
+
+<button type="submit">
+Надіслати
+</button>
+
+<div id="reviewSuccess" class="success">
+
+✔ Відгук успішно надіслано
+
+</div>
+
+</form>
+
+</section>
+
+<script src="frontend.js"></script>
+
+</body>
+</html>

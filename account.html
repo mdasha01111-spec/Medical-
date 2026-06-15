@@ -1,0 +1,108 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Кабінет пацієнта</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<nav>
+
+<div class="logo">
+Medical+
+</div>
+
+<div class="menu">
+
+<a href="index.html">Головна</a>
+
+<a href="about.html">Про нас</a>
+
+<a href="doctors.html">Лікарі</a>
+
+<a href="appointment.html">Запис</a>
+
+<a href="register.html">Реєстрація</a>
+
+<a href="account.html" class="account-link">Кабінет</a>
+
+<a href="review.html">Відгук</a>
+
+<a href="admin-login.html">Адмін</a>
+
+</div>
+
+</nav>
+
+</header>
+
+<section class="account-container">
+
+<h1 class="title">
+Кабінет пацієнта
+</h1>
+
+<p class="form-intro">
+Увійдіть за email та паролем, щоб переглянути свої записи на прийом.
+</p>
+
+<form id="accountForm" class="form account-form">
+
+<input type="email"
+id="accountEmail"
+placeholder="Email"
+required>
+
+<input type="password"
+id="accountPasswordLogin"
+placeholder="Пароль"
+required>
+
+<button type="submit">
+Показати мої записи
+</button>
+
+</form>
+
+<div class="account-table-wrap">
+
+<table class="admin-table account-table">
+
+<thead>
+
+<tr>
+<th>Лікар</th>
+<th>Дата</th>
+<th>Час</th>
+<th>Симптоми</th>
+<th>Телефон</th>
+<th>Email</th>
+</tr>
+
+</thead>
+
+<tbody id="userAppointmentsTable">
+<tr><td colspan="6">Увійдіть, щоб побачити записи</td></tr>
+</tbody>
+
+</table>
+
+</div>
+
+</section>
+
+<script src="frontend.js"></script>
+
+</body>
+</html>

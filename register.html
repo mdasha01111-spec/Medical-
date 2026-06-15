@@ -1,0 +1,94 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Реєстрація</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<nav>
+
+<div class="logo">
+Medical+
+</div>
+
+<div class="menu">
+
+<a href="index.html">Головна</a>
+
+<a href="about.html">Про нас</a>
+
+<a href="doctors.html">Лікарі</a>
+
+<a href="appointment.html">Запис</a>
+
+<a href="register.html">Реєстрація</a>
+
+<a href="account.html" class="account-link">Кабінет</a>
+
+<a href="review.html">Відгук</a>
+
+<a href="admin-login.html">Адмін</a>
+
+</div>
+
+</nav>
+
+</header>
+
+<section>
+
+<h1 class="title">
+Реєстрація
+</h1>
+
+<p class="form-intro">
+Створіть кабінет пацієнта, щоб переглядати свої записи на прийом за email та паролем.
+</p>
+
+<form id="registerForm" class="form">
+
+<input type="email"
+id="email"
+placeholder="Email"
+required>
+
+<input type="password"
+id="password1"
+placeholder="Пароль"
+required>
+
+<input type="password"
+id="password2"
+placeholder="Повторіть пароль"
+required>
+
+<div id="error" class="error"></div>
+
+<button type="submit">
+Зареєструватись
+</button>
+
+<div id="registerSuccess" class="success">
+
+✔ Реєстрація успішна
+
+</div>
+
+</form>
+
+</section>
+
+<script src="frontend.js"></script>
+
+</body>
+</html>
